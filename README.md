@@ -26,17 +26,17 @@
 7. [🎯 The Big Picture](#-the-big-picture)
 8. [🧠 Quick Recall Cheat Sheet](#-quick-recall-cheat-sheet)
 
-**📘 Session 02 — Pipeline, Static Files & Routing**
-9. [🔧 Section 06 — Middleware](#-section-06--middleware)
-10. [📁 Section 07 — Static Files](#-section-07--static-files)
-11. [🗺️ Section 08 — Routing](#️-section-08--routing)
-12. [🧠 Session 02 Cheat Sheet](#-session-02-cheat-sheet)
+**📘 Session 02 — Pipeline, Static Files & Routing**<br>
+9. [🔧 Section 06 — Middleware](#-section-06--middleware)<br>
+10. [📁 Section 07 — Static Files](#-section-07--static-files)<br>
+11. [🗺️ Section 08 — Routing](#️-section-08--routing)<br>
+12. [🧠 Session 02 Cheat Sheet](#-session-02-cheat-sheet)<br>
 
-**📙 Session 03 — Controllers, Binding, Validation & Results**
-13. [🎮 Section 09 — Controllers & Action Methods](#-section-09--controllers--action-methods)
-14. [🔄 Section 10 — Model Binding](#-section-10--model-binding)
-15. [✅ Section 11 — Validation & ModelState](#-section-11--validation--modelstate)
-16. [📤 Section 12 — Action Results](#-section-12--action-results)
+**📙 Session 03 — Controllers, Binding, Validation & Results**<br>
+13. [🎮 Section 09 — Controllers & Action Methods](#-section-09--controllers--action-methods)<br>
+14. [🔄 Section 10 — Model Binding](#-section-10--model-binding)<br>
+15. [✅ Section 11 — Validation & ModelState](#-section-11--validation--modelstate)<br>
+16. [📤 Section 12 — Action Results](#-section-12--action-results)<br>
 17. [🧠 Session 03 Cheat Sheet](#-session-03-cheat-sheet)
 
 ---
