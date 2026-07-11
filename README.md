@@ -1,9 +1,9 @@
 # 📘 Pre ASP.NET Core — Study Notes
 
 > Personal study reference covering the foundations every ASP.NET Core developer needs: the Web & HTTP, Kestrel, environments, configuration, MVC vs Web API, the middleware pipeline, static files, routing, controllers, model binding, validation, and action results.
-
-**📗 Session 01** — Web/HTTP foundations, Kestrel, environments, configuration, MVC vs Web API
-**📘 Session 02** — Middleware pipeline, static files, routing
+<br>
+**📗 Session 01** — Web/HTTP foundations, Kestrel, environments, configuration, MVC vs Web API<br>
+**📘 Session 02** — Middleware pipeline, static files, routing<br>
 **📙 Session 03** — Controllers & actions, model binding, validation, action results
 
 <p align="center">
